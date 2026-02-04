@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minitest1</title>
+</head>
+<body>
+    <h1>Minitest1</h1>
+    <script>
+        let students = ["Quý", "Nam", "Lan", "Hùng", "Nam"];
+        console.log("Danh sách sinh viên ban đầu:", students);
+        for(let i = 0; i < students.length; i++) {
+            console.log("Sinh viên thứ " + (i + 1) + " là: " + students[i]);
+        }
+       
+        console.log("Danh sách sinh viên sau khi đảo ngược:");
+        let studentrever = students.reverse();
+        for(let i = 0; i < studentrever.length; i++) {
+            console.log("Sinh viên thứ " + (i + 1) + " là: " + studentrever[i]);
+        }
+
+        for(let i = 0; i < students.length; i++) {
+            if(students [i] === "Lan"){
+                console.log("Tên Lan tồn tại trong mảng");
+                break;
+            }else{
+                console.log("Tên Lan không tồn tại trong mảng");
+                break;
+            }
+        }
+        
+        for(let j = 0; j < students.length; j++) {
+            if(students [j] === "Nam"){
+                console.log("Đã tìm thấy tên Nam ở vị trí thứ", j);
+                break;
+        }
+    }
+        
+    </script>
+</body>
+</html>
